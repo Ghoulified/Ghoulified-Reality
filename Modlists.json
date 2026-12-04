@@ -25,7 +25,12 @@
       "machineURL": "GhoulifiedReality",
       "discordURL": "http://discord.gg/bungalo",
       "websiteURL": "https://themoddingbungalo.com/lists/ghoulified/index/",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "561307",
+        "slug": "raymra",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "nPAqfe2bn+Q=",
