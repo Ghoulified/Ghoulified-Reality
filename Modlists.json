@@ -20,11 +20,11 @@
     "force_down": false,
     "links": {
       "image": "https://raw.githubusercontent.com/Ghoulified/Ghoulified-Reality/refs/heads/main/GR%20New%20Logo.webp",
-      "readme": "https://themoddingbungalo.com/lists/ghoulified/index/",
+      "readme": "https://themoddingbungalo.com/lists/ghoulified/read-me",
       "download": "https://authored-files.wabbajack.org/GR.wabbajack_93b38fe8-21c6-43de-af10-f8ed71b4e94b",
       "machineURL": "GhoulifiedReality",
       "discordURL": "http://discord.gg/bungalo",
-      "websiteURL": "https://themoddingbungalo.com/lists/ghoulified/index/",
+      "websiteURL": "https://themoddingbungalo.com/modlists/ghoulified",
       "nexusCollection": {
         "collectionId": "561307",
         "slug": "raymra",
