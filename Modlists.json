@@ -21,7 +21,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Ghoulified/Ghoulified-Reality/refs/heads/main/GR%20New%20Logo.webp",
       "readme": "https://themoddingbungalo.com/lists/ghoulified/read-me",
-      "download": "https://authored-files.wabbajack.org/GR.wabbajack_93b38fe8-21c6-43de-af10-f8ed71b4e94b",
+      "download": "https://authored-files.wabbajack.org/GR.wabbajack_d9557f7c-59fc-48b0-abff-fa6d0e62d4aa",
       "machineURL": "GhoulifiedReality",
       "discordURL": "http://discord.gg/bungalo",
       "websiteURL": "https://themoddingbungalo.com/modlists/ghoulified",
@@ -33,17 +33,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "nPAqfe2bn+Q=",
-      "Size": 2879826805,
-      "NumberOfArchives": 1700,
-      "SizeOfArchives": 132137708334,
-      "NumberOfInstalledFiles": 221110,
-      "SizeOfInstalledFiles": 177669743281,
-      "TotalSize": 309807451615
+      "Hash": "C93vcXRxoPQ=",
+      "Size": 3288122871,
+      "NumberOfArchives": 1592,
+      "SizeOfArchives": 128074796124,
+      "NumberOfInstalledFiles": 197216,
+      "SizeOfInstalledFiles": 174733859996,
+      "TotalSize": 302808656120
     },
-    "version": "6.5.3",
+    "version": "7.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-04T01:42:09.6458675Z",
+    "dateUpdated": "2026-12-25T02:15:30.9831609Z",
     "repositoryName": ""
   },
   {
